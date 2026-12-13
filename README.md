@@ -9,12 +9,13 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | Gün | Konu | Klasör |
 |-----|------|--------|
 | 1 | İlk kod: `print()` | [gun-01](gun-01) |
-| 2 | Değişkenler | yakında |
+| 2 | Değişkenler | [gun-02](gun-02) |
+| 3 | Bilgisayar soru soruyor: `input()` | yakında |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-01/merhaba.py
+python gun-02/degiskenler.py
 ```
