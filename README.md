@@ -10,12 +10,14 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 |-----|------|--------|
 | 1 | İlk kod: `print()` | [gun-01](gun-01) |
 | 2 | Değişkenler | [gun-02](gun-02) |
-| 3 | Bilgisayar soru soruyor: `input()` | yakında |
+| 3 | Bilgisayar soru soruyor: `input()` | [gun-03](gun-03) |
+| 4 | Kaç gün yaşadın? `int()` | [gun-04](gun-04) |
+| 5 | Bilgisayar karar veriyor: `if / else` | [gun-05](gun-05) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-02/degiskenler.py
+python gun-05/kapici.py
 ```
