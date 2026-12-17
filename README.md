@@ -13,11 +13,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 3 | Bilgisayar soru soruyor: `input()` | [gun-03](gun-03) |
 | 4 | Kaç gün yaşadın? `int()` | [gun-04](gun-04) |
 | 5 | Bilgisayar karar veriyor: `if / else` | [gun-05](gun-05) |
+| 6 | Harf notu hesaplayıcı: `elif` | [gun-06](gun-06) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-05/kapici.py
+python gun-06/harf_notu.py
 ```
