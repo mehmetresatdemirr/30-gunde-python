@@ -14,11 +14,14 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 4 | Kaç gün yaşadın? `int()` | [gun-04](gun-04) |
 | 5 | Bilgisayar karar veriyor: `if / else` | [gun-05](gun-05) |
 | 6 | Harf notu hesaplayıcı: `elif` | [gun-06](gun-06) |
+| 7 | Vize-final ortalaması: `float` | [gun-07](gun-07) |
+| 8 | İki anahtarlı kilit: `and` | [gun-08](gun-08) |
+| 9 | Telefon kilidi: `or` | [gun-09](gun-09) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-06/harf_notu.py
+python gun-09/telefon_kilidi.py
 ```
