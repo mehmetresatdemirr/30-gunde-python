@@ -60,4 +60,4 @@ python telefon_kilidi.py
 Yüz sorusuna büyük harfle **Evet** yazdın, şifreye **hayır** dedin. Kilit açılır mı? A) Açılır B) Açılmaz 🤔
 Cevabı Gün 10'da veriyorum.
 
-⬅️ [Gün 8: and](../gun-08) · ➡️ Yarın, **Gün 10**
+⬅️ [Gün 8: and](../gun-08) · ➡️ [Gün 10: .lower()](../gun-10)
