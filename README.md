@@ -17,11 +17,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 7 | Vize-final ortalaması: `float` | [gun-07](gun-07) |
 | 8 | İki anahtarlı kilit: `and` | [gun-08](gun-08) |
 | 9 | Telefon kilidi: `or` | [gun-09](gun-09) |
+| 10 | Erişim reddedildi: `.lower()` | [gun-10](gun-10) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-09/telefon_kilidi.py
+python gun-10/erisim.py
 ```
