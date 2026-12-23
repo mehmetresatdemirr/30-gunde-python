@@ -19,11 +19,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 9 | Telefon kilidi: `or` | [gun-09](gun-09) |
 | 10 | Erişim reddedildi: `.lower()` | [gun-10](gun-10) |
 | 11 | Susmayan bilgisayar: `while` | [gun-11](gun-11) |
+| 12 | Annemden izin: `break` | [gun-12](gun-12) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-11/kalk.py
+python gun-12/izin.py
 ```

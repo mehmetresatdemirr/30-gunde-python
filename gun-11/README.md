@@ -42,4 +42,4 @@ python kalk.py
 `True` yerine `False` yazarsan ne olur? A) Bir kere der B) Hiç demez 🤔
 Cevabı Gün 12'de veriyorum.
 
-⬅️ [Gün 10: .lower()](../gun-10) · ➡️ Yarın, **Gün 12**
+⬅️ [Gün 10: .lower()](../gun-10) · ➡️ [Gün 12: break](../gun-12)
