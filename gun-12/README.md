@@ -46,4 +46,4 @@ Cevap yarın Gün 13'te.
 python izin.py
 ```
 
-⬅️ [Gün 11: while](../gun-11) · ➡️ Yarın, **Gün 13**
+⬅️ [Gün 11: while](../gun-11) · ➡️ [Gün 13: for + range](../gun-13)
