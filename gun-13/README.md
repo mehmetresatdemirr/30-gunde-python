@@ -46,4 +46,4 @@ Sen okulda hiç ceza yazdın mı?
 python ceza.py
 ```
 
-⬅️ [Gün 12: break](../gun-12) · ➡️ Yarın, **Gün 14**
+⬅️ [Gün 12: break](../gun-12) · ➡️ [Gün 14: random](../gun-14)

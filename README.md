@@ -21,11 +21,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 11 | Susmayan bilgisayar: `while` | [gun-11](gun-11) |
 | 12 | Annemden izin: `break` | [gun-12](gun-12) |
 | 13 | 100 kere ceza: `for` + `range` | [gun-13](gun-13) |
+| 14 | Sözlüye kim kalkacak? `random` | [gun-14](gun-14) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-13/ceza.py
+python gun-14/sozlu.py
 ```
