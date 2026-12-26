@@ -22,11 +22,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 12 | Annemden izin: `break` | [gun-12](gun-12) |
 | 13 | 100 kere ceza: `for` + `range` | [gun-13](gun-13) |
 | 14 | Sözlüye kim kalkacak? `random` | [gun-14](gun-14) |
+| 15 | Çarpım tablosu: iç içe `for` | [gun-15](gun-15) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-14/sozlu.py
+python gun-15/carpim_tablosu.py
 ```

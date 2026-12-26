@@ -45,4 +45,4 @@ Kim daha adil seçer?
 python sozlu.py
 ```
 
-⬅️ [Gün 13: for + range](../gun-13) · ➡️ Yarın, **Gün 15**
+⬅️ [Gün 13: for + range](../gun-13) · ➡️ [Gün 15: iç içe for](../gun-15)
