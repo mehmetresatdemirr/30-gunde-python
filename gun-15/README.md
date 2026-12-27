@@ -49,4 +49,4 @@ Cevap yarın Gün 16'da.
 python carpim_tablosu.py
 ```
 
-⬅️ [Gün 14: random](../gun-14) · ➡️ Yarın, **Gün 16**
+⬅️ [Gün 14: random](../gun-14) · ➡️ [Gün 16: geri sayan while](../gun-16)
