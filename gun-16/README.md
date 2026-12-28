@@ -55,4 +55,4 @@ Cevap yarın Gün 17'de.
 python bes_dakika_daha.py
 ```
 
-⬅️ [Gün 15: iç içe for](../gun-15) · ➡️ Yarın, **Gün 17**
+⬅️ [Gün 15: iç içe for](../gun-15) · ➡️ [Gün 17: liste](../gun-17)
