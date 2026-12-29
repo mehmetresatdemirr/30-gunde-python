@@ -49,4 +49,4 @@ Listeye kendi çantandan bir eşya ekle. Virgülü ve tırnakları unutma!
 python minecraft_cantam.py
 ```
 
-⬅️ [Gün 16: geri sayan while](../gun-16) · ➡️ Yarın, **Gün 18**
+⬅️ [Gün 16: geri sayan while](../gun-16) · ➡️ [Gün 18: ilk 5 adım](../gun-18)

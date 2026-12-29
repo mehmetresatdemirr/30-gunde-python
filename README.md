@@ -25,11 +25,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 15 | Çarpım tablosu: iç içe `for` | [gun-15](gun-15) |
 | 16 | Beş dakika daha: geri sayan `while` | [gun-16](gun-16) |
 | 17 | Minecraft çantam: liste | [gun-17](gun-17) |
+| 18 | 17 günde öğrendiklerim: ilk 5 adım | [gun-18](gun-18) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-17/minecraft_cantam.py
+python gun-18/ilk_bes_adim.py
 ```
