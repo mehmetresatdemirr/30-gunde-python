@@ -57,4 +57,4 @@ Cevap yarın Gün 20'de.
 python boy_sirasi.py
 ```
 
-⬅️ [Gün 18: ilk 5 adım](../gun-18) · ➡️ Yarın, **Gün 20**
+⬅️ [Gün 18: ilk 5 adım](../gun-18) · ➡️ [Gün 20: dev desen](../gun-20)

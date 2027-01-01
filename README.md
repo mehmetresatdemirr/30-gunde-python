@@ -27,11 +27,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 17 | Minecraft çantam: liste | [gun-17](gun-17) |
 | 18 | 17 günde öğrendiklerim: ilk 5 adım | [gun-18](gun-18) |
 | 19 | Boy sırası: 19 günün karışımı | [gun-19](gun-19) |
+| 20 | 4 satırla dev desen: `turtle` | [gun-20](gun-20) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-19/boy_sirasi.py
+python gun-20/dev_desen.py
 ```
