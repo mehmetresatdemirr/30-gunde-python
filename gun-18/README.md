@@ -57,4 +57,4 @@ Sen kaçıncı adımdasın? Instagram'da yoruma rakamını yaz.
 python ilk_bes_adim.py
 ```
 
-⬅️ [Gün 17: liste](../gun-17) · ➡️ Yarın, **Gün 19**
+⬅️ [Gün 17: liste](../gun-17) · ➡️ [Gün 19: boy sırası](../gun-19)
