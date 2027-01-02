@@ -28,11 +28,12 @@ Instagram'da da her günün videosunu paylaşıyorum. Sen de sıfırdan başlıy
 | 18 | 17 günde öğrendiklerim: ilk 5 adım | [gun-18](gun-18) |
 | 19 | Boy sırası: 19 günün karışımı | [gun-19](gun-19) |
 | 20 | 4 satırla dev desen: `turtle` | [gun-20](gun-20) |
+| 21 | Cetvel yok, Python var: kenar sayısıyla şekil çizme | [gun-21](gun-21) |
 
 ## Nasıl kullanılır?
 
 Her klasörün içinde o günün kodu ve kısa bir açıklama (README) var. Kodu çalıştırmak için:
 
 ```bash
-python gun-20/dev_desen.py
+python gun-21/sekil_ciz.py
 ```

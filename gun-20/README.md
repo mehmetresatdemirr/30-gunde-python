@@ -45,4 +45,4 @@ Cevap yarın Gün 21'de.
 python dev_desen.py
 ```
 
-⬅️ [Gün 19: boy sırası](../gun-19) · ➡️ Yarın, **Gün 21**
+⬅️ [Gün 19: boy sırası](../gun-19) · ➡️ [Gün 21: cetvel yok, Python var](../gun-21)
